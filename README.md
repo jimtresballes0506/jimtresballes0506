@@ -1,15 +1,20 @@
 # Jim Tresballes
 
-**Web developer | PHP, JavaScript & MySQL**
+**Web development and workflow automation**
 
-I build and maintain websites and web apps. I can help fix a broken form, troubleshoot a PHP bug, or improve an existing site.
+I fix website bugs, improve forms, and maintain PHP, JavaScript, and MySQL apps. I also build workflows that help teams sort inboxes, follow up on meetings, and prepare briefings.
 
-## Selected projects
+## Workflow automation demos
 
-- **[Document Tracking System](https://github.com/jimtresballes0506/dts-blockchain)** — A PHP project for document approvals and status tracking. My contributions include a tracking-flow fix and an update to tracking timestamps.
-- **[RE:THREAD](https://jimtresballes0506.github.io/portfolio-index/thrift-store/)** — A storefront demo with a product catalog and shopping bag interface.
-- **[Portfolio index](https://github.com/jimtresballes0506/portfolio-index)** — More web project demos, including Aura Roastery.
+- **[AI Email Triage](https://github.com/jimtresballes0506/ai-email-triage)** — Sorts incoming email by category and priority, then drafts replies for a person to review before sending. Built with Make.
+- **[Meeting Action Items](https://github.com/jimtresballes0506/n8n-meeting-action-items)** — Turns meeting notes into a Notion task list and a Slack recap. Built with n8n.
+- **[Executive Briefing API](https://github.com/jimtresballes0506/fastapi-executive-briefing-api)** — Takes a company URL and returns a structured pre-meeting brief. Built with Python and FastAPI.
+
+## Web projects
+
+- **[Document Tracking System](https://github.com/jimtresballes0506/dts-blockchain)** — A PHP project for document approvals and status tracking. I contributed a tracking-flow fix and an update to tracking timestamps.
+- **[RE:THREAD](https://jimtresballes0506.github.io/portfolio-index/thrift-store/)** — A storefront demo with a product catalog and shopping bag interface. See the [portfolio index](https://github.com/jimtresballes0506/portfolio-index) for more demos.
 
 ## Contact
 
-For a website fix or a small project, [message me on LinkedIn](https://www.linkedin.com/in/jim-tresballes-4076b1279/) or [email me](mailto:jimtresballes0506@gmail.com). Tell me what’s happening and what you want the site to do instead.
+Have a website issue or a process you’re doing by hand? [Message me on LinkedIn](https://www.linkedin.com/in/jim-tresballes-4076b1279/) or [email me](mailto:jimtresballes0506@gmail.com). Tell me how it works today and what you’d like to change.
