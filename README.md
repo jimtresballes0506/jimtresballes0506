@@ -1,29 +1,15 @@
-# Hi there! I'm Jim Tresballes 👋
+# Jim Tresballes
 
-### Junior Software Developer | Aspiring Full-Stack Engineer
+**Web developer | PHP, JavaScript & MySQL**
 
-I am a passionate junior software developer focused on building clean, efficient, and user-centric web applications. I love turning complex problems into intuitive digital solutions and continuously learning modern technologies to sharpen my craft.
+I build and maintain websites and web apps. I can help fix a broken form, troubleshoot a PHP bug, or improve an existing site.
 
----
+## Selected projects
 
-### Tech Stack & Tools
+- **[Document Tracking System](https://github.com/jimtresballes0506/dts-blockchain)** — A PHP project for document approvals and status tracking. My contributions include a tracking-flow fix and an update to tracking timestamps.
+- **[RE:THREAD](https://jimtresballes0506.github.io/portfolio-index/thrift-store/)** — A storefront demo with a product catalog and shopping bag interface.
+- **[Portfolio index](https://github.com/jimtresballes0506/portfolio-index)** — More web project demos, including Aura Roastery.
 
-* **Languages:** JavaScript, HTML5, CSS, Python
-* **Frontend:** React, Tailwind CSS, Bootstrap
-* **Backend & Database:** Node.js, MySQL, Firebase
-* **Version Control & Tools:** Git, GitHub, VS Code
+## Contact
 
----
-
-### Current Focus
-
-* Building full-stack web applications to solve real-world problems.
-* Deepening my knowledge of advanced JavaScript and modern frontend frameworks.
-* Contributing to open-source projects and collaborating with other developers.
-
----
-
-### Let's Connect!
-
-* **Email:** jimtresballes0506@gmail.com
-* **LinkedIn:** www.linkedin.com/in/jim-tresballes-4076b1279
+For a website fix or a small project, [message me on LinkedIn](https://www.linkedin.com/in/jim-tresballes-4076b1279/) or [email me](mailto:jimtresballes0506@gmail.com). Tell me what’s happening and what you want the site to do instead.
