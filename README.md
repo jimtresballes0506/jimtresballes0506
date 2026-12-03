@@ -13,6 +13,7 @@ I build reliable AI workflows and web applications that reduce manual work for o
 | **[AI Email Triage & Draft Assistant](https://github.com/jimtresballes0506/ai-email-triage)** | Make.com, Gemini REST API, Google Sheets, Slack | Direct `POST` REST integration, structured JSON output, hybrid AI + keyword Urgent filter, `Break` auto-retries, human-in-the-loop `Pending Review` workflow | [Assistant SOP](https://github.com/jimtresballes0506/ai-email-triage/blob/main/docs/SOP-email-triage-assistant.md) |
 | **[Meeting Notes → Action Items Tracker](https://github.com/jimtresballes0506/n8n-meeting-action-items)** | n8n, JavaScript, Gemini REST API, Notion, Slack | Code-level **PII redaction firewall** (masks emails, phones & card numbers before AI) with `node --test` unit tests, `1 → Many` array splitting, anti-spam aggregation, dedicated Global Error Notifier | [Assistant SOP](https://github.com/jimtresballes0506/n8n-meeting-action-items/blob/main/docs/SOP-meeting-action-items.md) |
 | **[Executive Pre-Meeting Briefing API](https://github.com/jimtresballes0506/fastapi-executive-briefing-api)** | Python, FastAPI, `httpx`, BeautifulSoup, Gemini API, `pytest` | Timing-safe `x-api-key` header auth, **SSRF IP/redirect protection**, HTML cleaning with token cap, exponential-backoff retries, anti-hallucination grounding, 9 offline `pytest` tests | [Assistant SOP](https://github.com/jimtresballes0506/fastapi-executive-briefing-api/blob/main/docs/SOP-executive-briefing-api.md) |
+| **[AI SOP & Training Q&A Assistant](https://github.com/jimtresballes0506/ai-sop-qa-assistant)** | Python, FastAPI, Vanilla JS, Gemini REST API, `pytest` | Transparent **grounded RAG** over real SOPs with multi-term retrieval guard, zero-LLM deterministic refusal, verified chunk-ID citations, XSS-safe Chat UI, live Training SOP-Gap log (`GET /gaps`), 10 `pytest` tests | [Indexed SOPs](https://github.com/jimtresballes0506/ai-sop-qa-assistant/tree/main/sops) |
 
 ---
 
@@ -25,7 +26,7 @@ I build reliable AI workflows and web applications that reduce manual work for o
 
 ## Core Skills & Tools
 
-- **AI & Workflow Automation:** Make.com, n8n, Gemini REST API, Structured JSON Outputs, Webhooks, Error Handling & Retries
+- **AI & Workflow Automation:** Make.com, n8n, Grounded RAG & Citations, Gemini REST API, Structured JSON Outputs, Webhooks, Error Handling & Retries
 - **Development & APIs:** Python (FastAPI, `pytest`), JavaScript (Node.js), PHP, MySQL, REST APIs (Client & Server), HTML/CSS
 - **Business Systems & Ops:** Notion, Google Sheets, Slack, Data Privacy & PII Safeguards, Nontechnical SOP Documentation
 
